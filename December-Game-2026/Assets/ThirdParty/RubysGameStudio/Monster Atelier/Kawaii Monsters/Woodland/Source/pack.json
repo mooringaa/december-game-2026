@@ -1,0 +1,68 @@
+{
+  "id": "kawaii-woodland",
+  "number": 2,
+  "title": "Woodland Friends",
+  "version": "1.0.0",
+  "characters": [
+    {
+      "id": "tabby-cat",
+      "name": "Tabby Cat",
+      "description": "A striped cat with a quick paw swipe.",
+      "color": "#d7baa8"
+    },
+    {
+      "id": "hunting-dog",
+      "name": "Hunting Dog",
+      "description": "A German Shorthaired Pointer with floppy ears and liver-brown patches.",
+      "color": "#e1b794"
+    },
+    {
+      "id": "german-shepherd",
+      "name": "German Shepherd",
+      "description": "A sandy pup with upright ears and a dark saddle.",
+      "color": "#e7af82"
+    },
+    {
+      "id": "red-fox",
+      "name": "Red Fox",
+      "description": "A rust-colored kit with a white tail tip and a quick pounce.",
+      "color": "#e6a282"
+    },
+    {
+      "id": "lynx",
+      "name": "Lynx",
+      "description": "A tuft-eared kitten with broad paws and a short bobtail.",
+      "color": "#dfb18e"
+    },
+    {
+      "id": "roe-fawn",
+      "name": "Roe Deer Fawn",
+      "description": "A spotted fawn with tall ears and a light step.",
+      "color": "#ecc097"
+    },
+    {
+      "id": "badger",
+      "name": "Badger",
+      "description": "A low, broad badger with bold cheek stripes.",
+      "color": "#d0bcb3"
+    },
+    {
+      "id": "otter",
+      "name": "River Otter",
+      "description": "A low-slung otter with a cream throat and a tapered tail.",
+      "color": "#d9ab90"
+    },
+    {
+      "id": "red-squirrel",
+      "name": "Red Squirrel",
+      "description": "A small squirrel with a bushy tail and a springy hop.",
+      "color": "#e3a083"
+    },
+    {
+      "id": "beaver",
+      "name": "Beaver",
+      "description": "A stout little beaver with two incisors and a paddle tail.",
+      "color": "#d59c79"
+    }
+  ]
+}

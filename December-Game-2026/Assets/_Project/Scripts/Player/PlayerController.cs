@@ -32,6 +32,9 @@ public class PlayerController : MonoBehaviour
     private float _dashCooldownTimer;
     private float _attackCooldownTimer;
 
+    public bool IsDashing => _dashTimer > 0f;
+    public float HorizontalInput => _inputX;
+
     private readonly HashSet<Enemy> _hitBuffer = new HashSet<Enemy>();
 
     private void Awake()
@@ -114,7 +117,7 @@ public class PlayerController : MonoBehaviour
         return (Vector2)transform.position + new Vector2(attackOffset.x * _facing, attackOffset.y);
     }
 
-    private bool IsGrounded()
+    public bool IsGrounded()
     {
         Bounds b = _col.bounds;
         Vector2 center = new Vector2(b.center.x, b.min.y - 0.05f);

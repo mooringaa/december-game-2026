@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -33,6 +34,7 @@ public class PlayerController : MonoBehaviour
     private float _attackCooldownTimer;
 
     public bool IsDashing => _dashTimer > 0f;
+    public event Action Attacked;
     public float HorizontalInput => _inputX;
 
     private readonly HashSet<Enemy> _hitBuffer = new HashSet<Enemy>();
@@ -100,6 +102,7 @@ public class PlayerController : MonoBehaviour
     {
         if (_attackCooldownTimer > 0f) return;
         _attackCooldownTimer = attackCooldown;
+        Attacked?.Invoke();
 
         _hitBuffer.Clear();
         foreach (var hit in Physics2D.OverlapCircleAll(AttackCenter(), attackRange))
